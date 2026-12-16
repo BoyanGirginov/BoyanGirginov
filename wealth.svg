@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="550" height="333" viewBox="0 0 550 333" role="img" aria-labelledby="title desc">
+<title id="title">The top 1%’s share of U.S. wealth</title>
+<desc id="desc">The share grew from 22.8% in 1989 to 31.9% in 2025.</desc>
+<rect width="100%" height="100%" rx="14" fill="#EDF1FF"/>
+<text x="28" y="43" font-family="Arial, sans-serif" font-size="18" font-weight="700" text-anchor="start" fill="#244DE4">U.S. HOUSEHOLD WEALTH</text>
+<text x="28" y="89" font-family="Georgia, serif" font-size="33" font-weight="700" text-anchor="start" fill="#161E2E">Wealth held by the top 1%</text>
+<circle cx="147" cy="193" r="72" fill="none" stroke="#CFD8F5" stroke-width="21" stroke-dasharray="452.389 452.389" transform="rotate(-90 147 193)"/>
+<circle cx="147" cy="193" r="72" fill="none" stroke="#244DE4" stroke-width="21" stroke-dasharray="103.145 452.389" transform="rotate(-90 147 193)"/>
+<text x="147" y="204" font-family="Arial, sans-serif" font-size="33" font-weight="700" text-anchor="middle" fill="#161E2E">22.8%</text>
+<text x="147" y="311" font-family="Arial, sans-serif" font-size="21" font-weight="700" text-anchor="middle" fill="#495466">Q3 1989</text>
+<circle cx="403" cy="193" r="72" fill="none" stroke="#CFD8F5" stroke-width="21" stroke-dasharray="452.389 452.389" transform="rotate(-90 403 193)"/>
+<circle cx="403" cy="193" r="72" fill="none" stroke="#244DE4" stroke-width="21" stroke-dasharray="144.312 452.389" transform="rotate(-90 403 193)"/>
+<text x="403" y="204" font-family="Arial, sans-serif" font-size="33" font-weight="700" text-anchor="middle" fill="#161E2E">31.9%</text>
+<text x="403" y="311" font-family="Arial, sans-serif" font-size="21" font-weight="700" text-anchor="middle" fill="#495466">Q4 2025</text>
+</svg>
