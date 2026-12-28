@@ -1,67 +1,33 @@
-<h2 align="left">Supp World👋! My name is Bobby and I'm a Finance / Data / Videography Geek from The Matrix</h2>
+<a href="https://github.com/BoyanGirginov/BoyanGirginov/blob/main/knot.py"><img src="knot.svg" width="100%" alt="Boyan Girginov • Financial data visualization. A trefoil knot with 61 strands drawn in Python."></a>
 
-###
+I’m **Bobby**. I used to manage five mutual funds. Today I lead data and content at **Leverage Shares** and make graphics for [**Visual Capitalist**](https://www.visualcapitalist.com/author/boyan-girginov/).
 
-<h2 align="left">💻Tech Stack:</h2>
+[LinkedIn](https://www.linkedin.com/in/boyangirginov/) · [X](https://x.com/Boyan_Girginov) · [Market videos](https://www.instagram.com/marketdataviz/) · [Tableau](https://public.tableau.com/app/profile/boyan.girginov/vizzes) · [Flourish](https://app.flourish.studio/@boyan.girginov1)
 
-###
+### Inside the knot
 
-<br clear="both">
+The knot turns [Berkshire Hathaway’s 1965–2025 returns](https://www.visualcapitalist.com/warren-buffett-vs-the-sp-500-growth-of-100-1965-2025/) into 61 strands. Berkshire beat the S&P 500 in 40 periods (mint). The index won the other 21 (cyan). Brighter strands mark wider gaps.
 
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-line-wordmark.svg" height="40" alt="amazonwebservices logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/anaconda/anaconda-original.svg" height="40" alt="anaconda logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/canva/canva-original.svg" height="40" alt="canva logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" height="40" alt="figma logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" height="40" alt="github logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="40" alt="git logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kaggle/kaggle-original.svg" height="40" alt="kaggle logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="40" alt="mysql logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" height="40" alt="numpy logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40" alt="python logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/trello/trello-plain.svg" height="40" alt="trello logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" height="40" alt="vscode logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/photoshop/photoshop-plain.svg" height="40" alt="photoshop logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/premierepro/premierepro-plain.svg" height="40" alt="premierepro logo"  />
-</div>
+**2008 is mint.** Berkshire lost 31.8% and still beat the index by 5.2 percentage points.
 
-###
+[Python source](knot.py) · [Returns CSV](returns.csv) · [Method and sources](METHODS.md)
 
-<h2 align="left">Social Media:</h2>
+<details>
+<summary>🐇 <strong>Follow the white rabbit</strong></summary>
 
-###
+Run the knot in your terminal with Git and Python 3.9 or later. Pick a year from 1965 to 2025, or omit `--year 2008` to cycle through all 61 periods.
 
-<div align="left">
-  <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/linkedin/default.svg" width="52" height="40" alt="linkedin logo"  />
-  <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/twitter/default.svg" width="52" height="40" alt="twitter logo"  />
-  <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/discord/default.svg" width="52" height="40" alt="discord logo"  />
-  <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/youtube/default.svg" width="52" height="40" alt="youtube logo"  />
-  <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/instagram/default.svg" width="52" height="40" alt="instagram logo"  />
-</div>
+```sh
+git clone https://github.com/BoyanGirginov/BoyanGirginov.git
+cd BoyanGirginov
+python knot.py --year 2008
+```
 
-###
+Press `Ctrl+C` to exit.
 
-<br clear="both">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/BoyanGirginov/BoyanGirginov/output/github-snake-dark.svg">
+  <img src="https://raw.githubusercontent.com/BoyanGirginov/BoyanGirginov/output/github-snake.svg" width="100%" alt="A snake winding through my GitHub contribution graph.">
+</picture>
 
-<img align="right" height="150" src="https://media2.giphy.com/media/zXmbOaTpbY6mA/giphy.gif?cid=6c09b952b12an914h3dtlquxct1cszdhqr75icfce5uzpw60&ep=v1_internal_gif_by_id&rid=giphy.gif&ct=g"  />
-
-###
-
-<br clear="both">
-
-###
-
-![snake gif](https://github.com/BoyanGirginov/BoyanGirginov/blob/output/github-snake-dark.svg)
+</details>
